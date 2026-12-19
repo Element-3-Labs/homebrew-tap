@@ -7,6 +7,7 @@ brew trust element-3-labs/tap   # newer Homebrew asks this once for a tap outsid
 brew install --cask element-3-labs/tap/lithium
 ```
 
-Lithium updates itself; `brew upgrade` works too. This tap is updated by Lithium's release workflow
-([`packaging/homebrew`](https://github.com/Element-3-Labs/lithium/tree/main/packaging/homebrew)): open
+Lithium updates itself; `brew upgrade` works too. This tap follows Lithium's releases within 6 hours:
+`.github/workflows/update.yml` takes the cask each release fills from
+[`packaging/homebrew`](https://github.com/Element-3-Labs/lithium/tree/main/packaging/homebrew). Open
 issues and pull requests in [the Lithium repository](https://github.com/Element-3-Labs/lithium/issues).
