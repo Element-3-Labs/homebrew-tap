@@ -5,8 +5,7 @@ cask "lithium" do
   sha256 arm:   "1ab39591c317f79ad1dce30c6dbf552b0d7ac7235810a942f66cbfb86fa3b8c8",
          intel: "06ac80c591c9da923add59adff085859cf43b514673e826acac2125b55fe4593"
 
-  url "https://github.com/Element-3-Labs/lithium/releases/download/v#{version}/Lithium_#{version}_#{arch}.dmg",
-      verified: "github.com/Element-3-Labs/lithium/"
+  url "https://github.com/Element-3-Labs/lithium/releases/download/v#{version}/Lithium_#{version}_#{arch}.dmg"
   name "Lithium"
   desc "Media server and player for movies, shows and music"
   homepage "https://lithium.stream/"

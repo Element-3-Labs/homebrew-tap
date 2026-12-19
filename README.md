@@ -3,6 +3,7 @@
 The [Lithium](https://lithium.stream) desktop app for macOS, as a Homebrew cask.
 
 ```sh
+brew trust element-3-labs/tap   # newer Homebrew asks this once for a tap outside Homebrew
 brew install --cask element-3-labs/tap/lithium
 ```
 
