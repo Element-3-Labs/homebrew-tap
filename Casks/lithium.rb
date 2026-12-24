@@ -1,9 +1,9 @@
 cask "lithium" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.9"
-  sha256 arm:   "d1011bfb06e930a1e20211d448ded330faba90700e4c6c7f7c15e7dbce2f008e",
-         intel: "3fff1686b869679eb875020a08b1ce956123dedb0de298922b6d3d2818433565"
+  version "0.9.10"
+  sha256 arm:   "74f27e788a91c016d83cfd024bfc488ad3e07026b00575dfc13942462b48564a",
+         intel: "58ed9fab1f4d2c323256fe34ffeb6c9c8b7d7e88c6e0a3270de052efc6ec3790"
 
   url "https://github.com/Element-3-Labs/lithium/releases/download/v#{version}/Lithium_#{version}_#{arch}.dmg"
   name "Lithium"
